@@ -1,0 +1,152 @@
+@font-face {
+  font-family: 'Coolvetica';
+  src: url('../src/fonts/coolvetica\ rg.otf') format('opentype');
+}
+@font-face {
+  font-family: 'CoolveticaCmprs';
+  src: url('../src/fonts/coolvetica\ compressed\ hv.otf') format('opentype');
+}
+@font-face {
+  font-family: 'Philosopher';
+  src: url('../src/fonts/Philosopher-Bold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Brolia';
+  src: url('../src/fonts/Brolia.otf') format('opentype');
+}
+@font-face {
+  font-family: 'Montvolca';
+  src: url('../src/fonts/Montvolca.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Ristorante';
+  src: url('../src/fonts/RistoranteSerif_PERSONAL_USE_ONLY.otf') format('opentype');
+}
+@font-face {
+  font-family: 'Roughnecks';
+  src: url('../src/fonts/ROUGHNECKS.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Dunkin';
+  src: url('../src/fonts/Dunkin.otf') format('opentype');
+}
+@font-face {
+  font-family: 'Guaraldo';
+  src: url('../src/fonts/GUARALDO\ PERSONAL\ USE.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Sinerva';
+  src: url('../src/fonts/Sinerva.otf') format('opentype');
+}
+@font-face {
+  font-family: 'Michael';
+  src: url('../src/fonts/michael.otf') format('opentype');
+}
+@font-face {
+  font-family: 'TypoGraphica';
+  src: url('../src/fonts/TypoGraphica_demo.otf') format('opentype');
+}
+@font-face {
+  font-family: 'Soria';
+  src: url('../src/fonts/soria-font.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Heathergreen';
+  src: url('../src/fonts/Heathergreen.otf') format('opentype');
+}
+@font-face {
+  font-family: 'Allenoire';
+  src: url('../src/fonts/Allenoire\ Font.otf') format('opentype');
+}
+@font-face {
+  font-family: 'Paradose';
+  src: url('../src/fonts/Ws\ Paradose\ Demo.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'HelloGood';
+  src: url('../src/fonts/hellogoodoldstyle-Regular\ dafont.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Bebas';
+  src: url('../src/fonts/BebasNeue-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Romelio';
+  src: url('../src/fonts/Romelio.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'OneStory';
+  src: url('../src/assets/fonts/OneStory.otf') format('opentype');
+}
+@font-face {
+  font-family: 'Allenoire';
+  src: url('../src/assets/fonts/Allenoire\ Font.otf') format('opentype');
+}
+@font-face {
+  font-family: 'Neka';
+  src: url('../src/assets/fonts/Neka\ Laurent\ \(Demo_Font\).ttf') format('truetype');
+}
+body{
+    background-attachment: fixed;
+    background-color: #f1efee;
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+.slide-in{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color:whitesmoke;
+  transform-origin: bottom;
+  z-index: 5000;
+}
+
+.slide-out{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color:whitesmoke;
+  transform-origin: top;
+  z-index: 5000;
+}
+
+@media (max-width: 600px) {
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+}
+@keyframes moveBackground {
+    0% {
+        transform: translateY(0px) rotate(0deg) translateX(-20px);
+    }
+    50% {
+        transform: translateY(0px) rotate(0deg) translateX(65px);
+    }
+    100% {
+        transform: translateY(0px) rotate(0deg) translateX(130px);
+    }
+}
+@media (max-width: 768px) {
+    
+
+    @keyframes moveBackground {
+    0% {
+        transform: translateY(0px) rotate(0deg) translateX(-30px);
+    }
+    50% {
+        transform: translateY(0px) rotate(0deg) translateX(0px);
+    }
+    100% {
+        transform: translateY(0px) rotate(0deg) translateX(20px);
+    }
+}
+}

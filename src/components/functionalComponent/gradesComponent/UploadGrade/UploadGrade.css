@@ -1,0 +1,479 @@
+/* UploadGrade.css */
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap');
+
+.upload-grade-container {
+  font-family: 'Rubik', sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.cycle-year-selector {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 30px auto;
+  font-size: 18px;
+  text-align: center;
+  background: linear-gradient(135deg, #667eea 0%, #5734aa 100%);
+  color: white;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+}
+
+.seleccionar {
+  font-family: 'Rubik', sans-serif;
+  font-weight: 500;
+  font-size: 1.1em;
+}
+
+#cycleYear {
+  font-size: 18px;
+  text-align: center;
+  font-family: 'Rubik', sans-serif;
+  padding: 12px;
+  width: 120px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-weight: 500;
+}
+
+.upload-grade {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Controles de periodo */
+.period-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  width: 100%;
+  justify-content: center;
+}
+
+.control-btn {
+  padding: 12px 20px;
+  border: 2px solid #667eea;
+  background: white;
+  color: #667eea;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: 'Rubik', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.control-btn:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Acordeón de periodos */
+.periods-accordion {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.period-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  border: 2px solid #f1f3f4;
+  transition: all 0.3s ease;
+}
+
+.period-card:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  border-color: #e1e5e9;
+}
+
+.period-card-header {
+  padding: 20px 25px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.period-card-header:hover {
+  background: linear-gradient(135deg, #e9ecef 0%, #dee2e6 100%);
+}
+
+.period-header-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.period-icon {
+  color: #667eea;
+  font-size: 1.2rem;
+}
+
+.period-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  font-family: 'Rubik', sans-serif;
+  color: #2d3748;
+}
+
+.period-stats {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-left: auto;
+  margin-right: 20px;
+}
+
+.grades-count {
+  font-size: 0.9rem;
+  color: #718096;
+  background: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.has-comment-icon {
+  color: #48bb78;
+  font-size: 1rem;
+}
+
+.expand-icon {
+  color: #667eea;
+  font-size: 1.1rem;
+  transition: transform 0.3s ease;
+}
+
+.period-card-content {
+  padding: 0;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Sección de calificaciones */
+.grades-section {
+  padding: 30px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.section-title {
+  font-family: 'Rubik', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #2d3748;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.grades-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.grade-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.category-label {
+  font-family: 'Rubik', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #4a5568;
+  margin-bottom: 5px;
+}
+
+.grade-input {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #e1e5e9;
+  border-radius: 10px;
+  text-align: center;
+  font-family: 'Rubik', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  background: white;
+  box-sizing: border-box;
+}
+
+.grade-input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  transform: translateY(-2px);
+}
+
+.grade-input::placeholder {
+  color: #a0aec0;
+  font-weight: 400;
+}
+
+/* Sección de comentarios */
+.comments-section {
+  padding: 30px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #f1f3f4 100%);
+}
+
+.comment-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  font-family: 'Rubik', sans-serif;
+  font-weight: 600;
+  color: #2d3748;
+  font-size: 1.1rem;
+}
+
+.comment-icon {
+  color: #667eea;
+  font-size: 1.1rem;
+}
+
+.comment-textarea {
+  width: 100%;
+  padding: 20px;
+  border: 2px solid #e1e5e9;
+  border-radius: 12px;
+  font-family: 'Rubik', sans-serif;
+  font-size: 0.95rem;
+  resize: vertical;
+  background: white;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  min-height: 120px;
+  line-height: 1.5;
+}
+
+.comment-textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.comment-hint {
+  font-size: 0.85rem;
+  color: #718096;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+/* Botones */
+.botonesGrades {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.BotonSubir {
+  padding: 18px 40px;
+  background: linear-gradient(135deg, #cad2f3 0%, #ece7ff 100%);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: 'Rubik', sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 280px;
+}
+
+.BotonSubir:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+.BotonReset {
+  padding: 18px 35px;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: 'Rubik', sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+  min-width: 200px;
+}
+
+.BotonReset:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);
+}
+
+.error-msg {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fed7d7;
+  color: #c53030;
+  padding: 20px 25px;
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 500px;
+  font-weight: 500;
+  border-left: 4px solid #c53030;
+  font-family: 'Rubik', sans-serif;
+}
+
+.error-icon {
+  font-size: 1.3rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .upload-grade-container {
+    padding: 15px;
+  }
+
+  .upload-grade {
+    padding: 20px;
+    border-radius: 15px;
+  }
+
+  .cycle-year-selector {
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    max-width: 300px;
+  }
+
+  .period-controls {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .control-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .period-card-header {
+    padding: 15px 20px;
+  }
+
+  .period-header-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .period-stats {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .period-title {
+    font-size: 1.1rem;
+  }
+
+  .grades-section,
+  .comments-section {
+    padding: 20px;
+  }
+
+  .grades-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .grade-input {
+    padding: 12px;
+  }
+
+  .botonesGrades {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .BotonSubir,
+  .BotonReset {
+    width: 100%;
+    min-width: auto;
+    justify-content: center;
+    padding: 16px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .upload-grade {
+    padding: 15px;
+  }
+
+  .period-card-header {
+    padding: 12px 15px;
+  }
+
+  .period-title {
+    font-size: 1rem;
+  }
+
+  .grades-section,
+  .comments-section {
+    padding: 15px;
+  }
+
+  .section-title {
+    font-size: 1.1rem;
+  }
+
+  .comment-textarea {
+    padding: 15px;
+    min-height: 100px;
+  }
+}
